@@ -4,3 +4,5 @@ Welcome to the hoge wiki!
 
 ### 動作確認
 Chrome で動作確認をしています。
+
+ページ2は[こちら](ページ2)
